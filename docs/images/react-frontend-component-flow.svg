@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">React Frontend component flow</title>
+  <desc id="desc">Vite serves a React app whose state selects Home, About, or Analysis views, composed from reusable visual components. Analysis is currently not connected to a backend.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1020"/>
+      <stop offset="1" stop-color="#171537"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="500" rx="26" fill="url(#bg)"/>
+  <text x="52" y="58" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">From dev server to interactive canvas</text>
+  <text x="52" y="87" fill="#a1a1aa" font-family="Segoe UI, Arial, sans-serif" font-size="15">A client-side component demo: polished visuals, prototype analysis.</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="52" y="190" width="172" height="110" rx="18" fill="#172235" stroke="#38bdf8"/>
+    <text x="138" y="230" text-anchor="middle" fill="#bae6fd" font-size="18" font-weight="700">Vite</text>
+    <text x="138" y="258" text-anchor="middle" fill="#cbd5e1" font-size="14">dev / build</text>
+    <path d="M225 245H291" stroke="#a78bfa" stroke-width="3" marker-end="url(#arr)"/>
+    <rect x="300" y="190" width="196" height="110" rx="18" fill="#211b3b" stroke="#a78bfa"/>
+    <text x="398" y="230" text-anchor="middle" fill="#ede9fe" font-size="18" font-weight="700">React App</text>
+    <text x="398" y="258" text-anchor="middle" fill="#cbd5e1" font-size="14">active view state</text>
+    <path d="M497 245H552V147H600" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arr)"/>
+    <path d="M497 245H600" stroke="#a78bfa" stroke-width="3" marker-end="url(#arr)"/>
+    <path d="M497 245H552V343H600" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arr)"/>
+    <rect x="608" y="106" width="207" height="82" rx="16" fill="#142839" stroke="#38bdf8"/>
+    <text x="711" y="140" text-anchor="middle" fill="#bae6fd" font-size="17" font-weight="700">Home</text>
+    <text x="711" y="165" text-anchor="middle" fill="#cbd5e1" font-size="13">gallery · carousel · chart</text>
+    <rect x="608" y="204" width="207" height="82" rx="16" fill="#292319" stroke="#fbbf24"/>
+    <text x="711" y="238" text-anchor="middle" fill="#fef3c7" font-size="17" font-weight="700">About</text>
+    <text x="711" y="263" text-anchor="middle" fill="#cbd5e1" font-size="13">stepper · cards</text>
+    <rect x="608" y="302" width="207" height="82" rx="16" fill="#2b1722" stroke="#fb7185"/>
+    <text x="711" y="336" text-anchor="middle" fill="#fecdd3" font-size="17" font-weight="700">Analysis</text>
+    <text x="711" y="361" text-anchor="middle" fill="#cbd5e1" font-size="13">review entry · mock controls</text>
+    <path d="M816 147H866V245H901" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arr)"/>
+    <path d="M816 245H901" stroke="#a78bfa" stroke-width="3" marker-end="url(#arr)"/>
+    <path d="M816 343H866V245H901" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arr)"/>
+    <rect x="909" y="190" width="234" height="110" rx="18" fill="#172b28" stroke="#34d399"/>
+    <text x="1026" y="230" text-anchor="middle" fill="#d1fae5" font-size="18" font-weight="700">Reusable UI</text>
+    <text x="1026" y="258" text-anchor="middle" fill="#cbd5e1" font-size="14">effects · galleries · cards</text>
+    <rect x="52" y="426" width="1091" height="42" rx="12" fill="#291820" stroke="#fb7185" stroke-opacity=".55"/>
+    <text x="74" y="453" fill="#fecdd3" font-size="14" font-weight="600">Analysis does not call a model or API. The chart is local sample data; no review is actually scored.</text>
+  </g>
+</svg>
